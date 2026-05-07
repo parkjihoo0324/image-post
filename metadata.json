@@ -1,0 +1,6 @@
+{
+  "name": "Pixel - Image Resizer",
+  "description": "A clean, functional image resizing tool with aspect ratio locking and high-quality canvas scaling. Replicates the reference UI with a professional dual-panel layout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
